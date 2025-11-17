@@ -1,0 +1,23 @@
+# Arduino特定文件
+*.ino.local
+*.ino.with_bootloader.*
+build/
+.preprocessed/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+
+# 开发环境
+.vscode/
+.idea/
+*.swp
+
+# 本地配置
+local_config.h
+wifi_credentials.h
+
+# 发布文件（除了releases目录）
+/*.hex
+/*.bin
